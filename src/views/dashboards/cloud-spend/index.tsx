@@ -116,7 +116,7 @@ function SpendTable() {
             <Label htmlFor="cloud-spend-search">Search resources</Label>
             <div className="relative">
               <Search aria-hidden="true" className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2" />
-              <Input id="cloud-spend-search" type="search" className="h-11 pl-9" value={search}
+              <Input id="cloud-spend-search" type="search" className="h-11! pl-9!" value={search}
                 placeholder="Name, ID, owner, or service"
                 onChange={(event) => { setSearch(event.target.value); resetVerticalScroll(); }} />
             </div>
@@ -128,7 +128,7 @@ function SpendTable() {
                 setFilters((current) => ({ ...current, [key]: value ?? 'all' }));
                 resetVerticalScroll();
               }}>
-                <SelectTrigger id={`cloud-spend-${key}`} className="h-11 w-full lg:w-38">
+                <SelectTrigger id={`cloud-spend-${key}`} className="h-11! w-full lg:w-38">
                   <SelectValue>{filters[key] === 'all' ? 'All' : filters[key]}</SelectValue>
                 </SelectTrigger>
                 <SelectContent alignItemWithTrigger={false}>
