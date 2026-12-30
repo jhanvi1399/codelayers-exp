@@ -10,7 +10,7 @@ const FullLayout: FC = () => {
 
   return (
     <SidebarProvider
-           defaultOpen={true}
+      defaultOpen={false}
       style={{ "--sidebar-width-icon": "52px" } as React.CSSProperties}
     >
       
