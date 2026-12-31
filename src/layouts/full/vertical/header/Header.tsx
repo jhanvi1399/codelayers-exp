@@ -18,7 +18,8 @@ import Notifications from "./Notifications";
 
 const Header = () => {
  
-  const { toggleSidebar } = useSidebar();
+  const { isMobile, open, openMobile, toggleSidebar } = useSidebar();
+  const sidebarOpen = isMobile ? openMobile : open;
 
   return (
     <>
@@ -33,11 +34,12 @@ const Header = () => {
               <Button
                 variant="ghost"
                 size="icon"
-                className="p-2 hover:bg-primary/5 rounded-full transition cursor-pointer"
+                className="min-h-11 min-w-11 p-2 hover:bg-primary/5 rounded-full transition cursor-pointer"
+                aria-label={sidebarOpen ? "Collapse sidebar" : "Expand sidebar"}
+                aria-expanded={sidebarOpen}
                 onClick={toggleSidebar}
               >
-                <PanelLeft size={21}
-                />
+                <PanelLeft aria-hidden="true" size={21} />
               </Button>
 
 

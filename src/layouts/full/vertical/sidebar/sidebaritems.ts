@@ -86,6 +86,12 @@ const SidebarContent: MenuItem[] = [
         name: "Modern",
         icon: House,
         url: "/",
+      },
+      {
+        id: uniqueId(),
+        name: "Cloud Spend Explorer",
+        icon: Banknote,
+        url: "/dashboards/cloud-spend",
       }
     ],
   },
